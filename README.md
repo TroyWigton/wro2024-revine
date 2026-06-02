@@ -57,10 +57,6 @@ We are Team Révine, proudly representing our country Perú 🇵🇪 🤖 !
 ## 1. About us!
 ### 1.1 Team Presentation
 
-<p align = "center">
-  <img src = "https://github.com/user-attachments/assets/664a8f36-87c0-433d-9845-4cd4cd0c1975">
-  </p>
-
 |  | 🐨 🤖 🥐 🌟 🥋 🎨 🎼 🥧 🍀 | 🥇 🧑‍🚀 🦢 🏛️ 🎧 🏎️ 🏁 🚀 🌙 🔭 |
 | :---: | :---: | :---: |
 | **Name** | Isabella Gonzales | Maria Fernanda Zambrano |
