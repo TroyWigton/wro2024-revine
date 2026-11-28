@@ -118,7 +118,7 @@ Component | Quantity | Function |
 | 310 DC geared Encoder Motor | 1 | A high-speed DC motor used for propelling the car. |
 | Monocular Camera | 1 | A camera used for capturing images and videos, can be used for computer vision or live streaming. |
 | Jumper Cables | 17 | Used to connect various components together. |
-| USB Cable | 3 | A cable to connect the Raspberry Pi4 to the camera, Raspberry to Lidar, and Raspberry to Controller. |
+| USB Cable | 3 | A cable to connect the Raspberry Pi5 to the camera, Raspberry to Lidar, and Raspberry to Controller. |
 | ⁠Li-Po Battery 7.4 V 2200 mAh 20C | 1 | A lithium polymer battery that provides portable, high-density power. |
 
 ### 3.2 Wiring Diagram
