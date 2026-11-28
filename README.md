@@ -86,9 +86,7 @@ This experience has reminded us that endorsing difficulties means finding soluti
 
 ### 2.2 Flow Diagram
 
-<p align = "center">
-  <img src = "https://github.com/user-attachments/assets/337bbe93-56a9-46f5-a133-f05e7a8f700a">
-  </p>
+See the [Open Challenge flow diagram](schemes/flow_diagram_open_challenge.jpeg) and [Obstacle Challenge flow diagram](schemes/flow_diagram_obstacle_challenge.jpeg).
 
 > [!TIP]
 > You can find our Open Challenge and Obstacle Challenge diagram separately in the folder [schemes](schemes) of this repository.
