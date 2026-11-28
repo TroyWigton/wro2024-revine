@@ -86,10 +86,10 @@ This experience has reminded us that endorsing difficulties means finding soluti
 
 ### 2.2 Flow Diagram
 
-See the [Open Challenge flow diagram](schemes/flow_diagram_open_challenge.jpeg) and [Obstacle Challenge flow diagram](schemes/flow_diagram_obstacle_challenge.jpeg).
-
 > [!TIP]
 > You can find our Open Challenge and Obstacle Challenge diagram separately in the folder [schemes](schemes) of this repository.
+
+See the [Open Challenge flow diagram](schemes/flow_diagram_open_challenge.jpeg) and [Obstacle Challenge flow diagram](schemes/flow_diagram_obstacle_challenge.jpeg).
 
 ### 2.3 Why Python?
 Python is a widely used language, representing the best. It is used for fast and flexible development and, also, implemented for tasks that require high performance providing a solution for a system like ours, where we need to control hardware while efficiently processing data at the same time. We use it for the following advantages:
