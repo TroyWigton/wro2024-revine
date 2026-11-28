@@ -123,9 +123,7 @@ Component | Quantity | Function |
 
 ### 3.2 Wiring Diagram
 
-<p align = "center">
-  <img src = "schemes/wiring_diagram.jpeg">
-  </p>
+![Wiring diagram for the Riska autonomous car](./schemes/wiring_diagram.jpeg)
 
 ### 3.3 Reasons for Using Our Motors
 We selected two 310 DC Geared Encoder Motors. These motors are installed on the vehicle's rear axle, offering the torque and speed necessary for both stability and maneuverability.
