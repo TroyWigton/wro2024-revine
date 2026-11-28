@@ -126,7 +126,7 @@ Component | Quantity | Function |
 ### 3.2 Wiring Diagram
 
 <p align = "center">
-  <img src = "https://github.com/user-attachments/assets/c9d2e663-1c4f-429b-adc3-aad25e70b846">
+  <img src = "schemes/wiring_diagram.jpeg">
   </p>
 
 ### 3.3 Reasons for Using Our Motors
