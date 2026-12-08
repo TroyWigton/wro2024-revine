@@ -62,7 +62,6 @@ We are Team Révine, proudly representing our country Perú 🇵🇪 🤖 !
 | **Name** | Isabella Gonzales | Maria Fernanda Zambrano |
 | **Age** | 15 | 17 |
 | **Role** | Electronics and Technical Designer | Programming and Technical Analyst |
-| **Extra** | I love music (singing and playing the guitar), making origami, and painting. A fun fact about me is that I sang in the National Theather wearing pijamas when I was 6. | Some of my hobbies are swimming, reading, and playing instruments. A fun fact about me is that I am a huge F1 fan! |
 
 ### 1.2 Team Management
 Our project is the product of a collaborative effort by a talented and dedicated team, with each member contributing their unique expertise. As students of Robotek from Lima, Peru, we have learned valuable skills in robotics and technology. 
