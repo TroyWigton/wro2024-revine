@@ -1,3 +1,4 @@
+<img width="840" height="642" alt="Screenshot 2026-12-07 at 18 48 35" src="https://github.com/user-attachments/assets/6dd541c4-c0b3-48fa-8980-8521327502c0" />
 Welcome 🤩 ! 
 We are Team Révine, proudly representing our country Perú 🇵🇪 🤖 !
 ====
@@ -125,8 +126,9 @@ Component | Quantity | Function |
 ### 3.2 Wiring Diagram
 
 <p align = "center">
-  <img src = "https://github.com/user-attachments/assets/c9d2e663-1c4f-429b-adc3-aad25e70b846">
+  <img src = "https://github.com/user-attachments/assets/0369c2af-bb8e-4e22-80c2-2a0f2cc23637">
   </p>
+
 
 ### 3.3 Reasons for Using Our Motors
 We selected two 310 DC Geared Encoder Motors. These motors are installed on the vehicle's rear axle, offering the torque and speed necessary for both stability and maneuverability.
